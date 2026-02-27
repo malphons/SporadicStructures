@@ -1,0 +1,24 @@
+/* SporadicStructures - Sporadic Groups Styles */
+.page-layout { display: grid; grid-template-columns: 1fr; gap: var(--space-xl); padding: var(--space-xl) 0; }
+.page-intro { text-align: center; max-width: 700px; margin: 0 auto; padding: var(--space-xl) 0; }
+.page-intro h1 { font-size: 2rem; margin-bottom: var(--space-sm); }
+.page-intro .symbol { font-family: var(--font-mono); color: #F472B6; font-size: 1.5rem; margin-bottom: var(--space-md); display: block; }
+.page-intro p { color: var(--text-secondary); line-height: 1.7; }
+
+.viz-section { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; }
+.viz-section-header { display: flex; align-items: center; justify-content: space-between; padding: var(--space-md) var(--space-lg); border-bottom: 1px solid var(--border-subtle); }
+.viz-section-header h2 { font-size: 1rem; color: #F472B6; }
+.viz-section-body { display: flex; align-items: stretch; min-height: 400px; }
+.viz-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: var(--space-lg); position: relative; }
+.viz-sidebar { width: 280px; border-left: 1px solid var(--border-subtle); padding: var(--space-lg); background: var(--bg-secondary); display: flex; flex-direction: column; gap: var(--space-md); }
+.viz-sidebar h4 { color: #F472B6; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.viz-sidebar p { color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; }
+.viz-controls-bar { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border-top: 1px solid var(--border-subtle); background: var(--bg-secondary); flex-wrap: wrap; }
+
+.btn-accent { background: rgba(244,114,182,0.1); border-color: #F472B6; color: #F472B6; }
+.btn-accent:hover { background: rgba(244,114,182,0.2); }
+
+@media (max-width: 768px) {
+  .viz-section-body { flex-direction: column; }
+  .viz-sidebar { width: 100%; border-left: none; border-top: 1px solid var(--border-subtle); }
+}
